@@ -1,4 +1,4 @@
-![SkyVoice — Your computer, by voice](assets/logo.svg)
+![SkyVoice — Your computer, by voice](assets/logo-mountain.svg)
 
 # SkyVoice
 
