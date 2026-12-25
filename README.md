@@ -144,3 +144,82 @@ Free under the MIT license. Built by SUHEL ANSARI.
 ## Built by SUHEL ANSARI
 
 Made with ❤️ by SUHEL ANSARI, web developer.
+---
+
+# About SkyVoice — everything
+
+## 🎬 Watch it work
+
+SkyVoice floats over whatever you are doing. You speak, it reads the page and acts.
+
+- “WhatsApp kholo” — WhatsApp opens
+- “Show me my next meeting” — your meeting comes up
+- “Can you pull up the reviews?” — reviews open
+- “Remind me to go to the gym” — reminder saved
+- “Make the text bigger” — done by voice
+
+## 🧠 Choose your AI
+
+SkyVoice works free, with no account and no API key. Built-in commands run instantly on your device. Smart answers, agent plans and routines help you finish bigger goals step by step.
+
+## 🛡 You stay in charge
+
+- **Ask before** moving, sending, buying or deleting
+- **Stop** is always there — say “Stop” any time
+- You can see who hears you: permission status is always visible
+- Your reminders, notes, history and settings stay with you
+
+## ⚡ How fast is it?
+
+Built-in commands like opening apps, timers and reminders run instantly. Voice listening starts with one tap, live transcript shows as you speak, and replies are spoken back in your language.
+
+## 🌍 Does it speak my language?
+
+Yes — 95 language options: Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil, Telugu, Marathi, Gujarati, Punjabi, Kannada, Malayalam, Odia, Assamese, Arabic, Spanish, French, German, Portuguese, Russian, Chinese, Japanese, Korean, Italian, Turkish, Indonesian and many more.
+
+## 📱 Will it run on my device?
+
+| Device | Works |
+|---|---|
+| Mac | ✅ Safari / Chrome |
+| Windows | ✅ Chrome / Edge |
+| iPhone / iPad | ✅ Safari, Add to Home Screen |
+| Android | ✅ Chrome, Install app |
+| Linux | ✅ Chrome / Firefox |
+| Web | ✅ Any modern browser |
+
+## 🎙 Local commands
+
+| Say this | SkyVoice does |
+|---|---|
+| WhatsApp kholo | Opens WhatsApp |
+| YouTube open karo | Opens YouTube |
+| Show me my next meeting | Shows your meeting |
+| Can you pull up the reviews? | Opens reviews |
+| Remind me to go to the gym | Saves a reminder |
+| Note likho | Saves a note |
+| Timer lagao 5 minute | Starts a timer |
+| Call karo | Opens the dialler |
+| Search karo | Searches the web |
+
+## ❓ Before you download
+
+**Do I need an account or API key?** No. SkyVoice is free, no account, no key.
+
+**Can I use it offline?** Built-in commands and saved lists work best online; typing always works.
+
+**Can it see my screen while it works?** SkyVoice works on the page in front of you and shows a live demo of acting on screen.
+
+**Will it run on my computer?** Yes — Mac, Windows, Linux, iPhone, Android and Web.
+
+**Does it speak my language?** Yes, 95 languages including Hinglish and Hindi.
+
+## 💸 What does it cost?
+
+**Free.** No subscription, no API key, no account. Download it, allow microphone, and speak.
+
+## 🤝 Thank you
+
+Thank you to everyone using SkyVoice or helping to build it. Star ⭐ the project, download it free, and share it with friends.
+
+**Built by SUHEL ANSARI** — web developer.
