@@ -8,7 +8,7 @@
 
 SkyVoice is a free AI voice agent. Just speak — it opens apps and sites, searches, calls and messages, sets reminders, notes and tasks, runs timers, answers questions, and manages your devices with plans and routines. 95 language options: Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil, Telugu, Arabic, Spanish, French, Chinese, Japanese and more.
 
-![SkyVoice live demo](assets/skyvoice-4k.gif)
+![SkyVoice live demo](assets/skyvoice-best.gif)
 
 ![SkyVoice being used](assets/demo.svg)
 
