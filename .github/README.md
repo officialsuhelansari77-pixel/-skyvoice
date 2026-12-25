@@ -225,6 +225,8 @@ Yes — 95 language options: Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil,
 Thank you to everyone using SkyVoice or helping to build it. Star ⭐ the project, download it for free, and share it with friends.
 
 **Built by SUHEL ANSARI** — web developer.
+![iPhone, Mac, Android, Windows and Web](../assets/platforms.svg)
+
 ## 📲 Download and install SkyVoice
 
 ### ⬇️ How to download
