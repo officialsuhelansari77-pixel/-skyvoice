@@ -236,7 +236,7 @@ Thank you to everyone using SkyVoice or helping to build it. Star ⭐ the projec
 
 ### 📱 Install on iPhone / iPad
 1. Open SkyVoice in **Safari**.
-2. Tap **Share** ⬆️.
+2. Tap **Share** 📤.
 3. Tap **Add to Home Screen** ➕.
 4. Tap **Add**. SkyVoice now opens like an app. ✅
 
@@ -248,21 +248,21 @@ Thank you to everyone using SkyVoice or helping to build it. Star ⭐ the projec
 
 ### 🍎 Install on Mac
 1. Open SkyVoice in **Safari** or **Chrome**.
-2. Allow **Microphone** 🎙️ when asked.
+2. Allow **Microphone** 🎤 when asked.
 3. Add it to your Dock for one-click access. ✅
 
 ### 🪟 Install on Windows
 1. Open SkyVoice in **Chrome** or **Edge**.
-2. Allow **Microphone** 🎙️ when asked.
+2. Allow **Microphone** 🎤 when asked.
 3. Click **Install** in the address bar, if shown. ✅
 
 ### 🔐 Access and permissions
-- 🎙️ **Microphone** — so SkyVoice can hear your voice commands.
+- 🎤 **Microphone** — so SkyVoice can hear your voice commands.
 - 📷 **Camera** — only when you use camera features.
 - 📍 **Location** — only when you ask for nearby places or directions.
 - 🔔 **Notifications** — for reminders and routines.
 - ✅ You stay in control: SkyVoice asks before moving, sending, buying or deleting anything.
-- 🛑 Say **“Stop”** at any time to stop it instantly.
+- ⏹️ Say **“Stop”** at any time to stop it instantly.
 
 ### 🏷️ Tags
 `ai-voice-agent` `voice-assistant` `skyvoice` `free-ai` `hinglish` `hindi` `multilingual` `mac` `iphone` `android` `windows` `web-app` `productivity` `automation` `reminders` `open-source`
