@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<rect width="1200" height="640" rx="28" fill="#07163f"/>
+<rect x="70" y="60" width="1060" height="520" rx="22" fill="#ffffff"/>
+<rect x="70" y="60" width="1060" height="60" rx="22" fill="#e5e7eb"/>
+<circle cx="110" cy="90" r="11" fill="#ef4444"/><circle cx="142" cy="90" r="11" fill="#f59e0b"/><circle cx="174" cy="90" r="11" fill="#22c55e"/>
+<text x="230" y="99" font-family="Arial" font-size="26" fill="#374151">SkyVoice — live demo</text>
+<g font-family="Arial" font-size="30" fill="#111827">
+<text x="130" y="190" font-weight="700" font-size="44">📱 WhatsApp</text>
+<text x="130" y="255">▶️ YouTube</text>
+<text x="130" y="320">📷 Instagram</text>
+<text x="130" y="385">✉️ Gmail</text>
+</g>
+<g opacity="0"><rect x="300" y="455" width="600" height="80" rx="40" fill="#07163f"/><text x="600" y="507" font-family="Arial" font-size="32" fill="#fff" text-anchor="middle">🎙 WhatsApp kholo</text>
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.45;.55" dur="9s" repeatCount="indefinite"/></g>
+<g opacity="0"><rect x="300" y="455" width="600" height="80" rx="40" fill="#07163f"/><text x="600" y="507" font-family="Arial" font-size="32" fill="#fff" text-anchor="middle">🎙 Show me my next meeting</text>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.55;.65;.9;1" dur="9s" repeatCount="indefinite"/></g>
+<circle cx="1050" cy="180" r="16" fill="#22c55e"><animate attributeName="r" values="12;22;12" dur="1.2s" repeatCount="indefinite"/></circle>
+<text x="600" y="625" font-family="Arial" font-size="24" fill="#bfdbfe" text-anchor="middle">Listening… speaking… acting — live</text>
+</svg>
