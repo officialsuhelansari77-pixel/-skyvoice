@@ -1,4 +1,4 @@
-![SkyVoice — Your computer, by voice](assets/logo.svg)
+![SkyVoice — Your computer, by voice](../assets/logo.svg)
 
 # SkyVoice
 
@@ -8,9 +8,9 @@
 
 SkyVoice is a free AI voice agent. Just speak — it opens apps and sites, searches, calls and messages, sets reminders, notes and tasks, runs timers, answers questions, and manages your devices with plans and routines. 95 language options: Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil, Telugu, Arabic, Spanish, French, Chinese, Japanese and more.
 
-![SkyVoice live demo](assets/live-demo.svg)
+![SkyVoice live demo](../assets/live-demo.svg)
 
-![SkyVoice being used](assets/demo.svg)
+![SkyVoice being used](../assets/demo.svg)
 
 > “Can you pull up the reviews?” — SkyVoice listens, understands, and acts on the page in front of you.
 
@@ -121,7 +121,7 @@ Your reminders, notes, history and settings stay with you. No password or API ke
 
 > “Can you pull up the reviews?” — SkyVoice listens, understands, and acts on the page in front of you.
 
-![SkyVoice screens](assets/screens.svg)
+![SkyVoice screens](../assets/screens.svg)
 
 | Type or say what you want | Read the answer and ask more |
 |---|---|
