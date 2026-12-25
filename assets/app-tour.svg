@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><clipPath id="c"><rect x="70" y="70" width="1060" height="580" rx="24"/></clipPath></defs>
+<rect width="1200" height="720" rx="30" fill="#07163f"/>
+<rect x="60" y="50" width="1080" height="620" rx="26" fill="#0a1e5e"/>
+<g clip-path="url(#c)"><g font-family="Arial" fill="#fff">
+<animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,-430;0,-430;0,-860;0,-860;0,0" keyTimes="0;.28;.38;.62;.72;.95;1" dur="14s" repeatCount="indefinite"/>
+<text x="120" y="160" font-size="52" font-weight="800">Your reminders, notes &amp; tasks</text>
+<rect x="120" y="200" width="300" height="64" rx="32" fill="#22d3ee"/><text x="165" y="242" font-size="30" fill="#082f49">⏰ Reminders</text>
+<rect x="450" y="200" width="220" height="64" rx="32" fill="#123a9e"/><text x="500" y="242" font-size="30">📝 Notes</text>
+<rect x="700" y="200" width="220" height="64" rx="32" fill="#123a9e"/><text x="750" y="242" font-size="30">✅ Tasks</text>
+<text x="120" y="360" font-size="44" font-weight="800">Command history</text>
+<text x="120" y="425" font-size="30" fill="#bfdbfe">🎙 “WhatsApp kholo” — phir se chalao</text>
+<text x="120" y="560" font-size="52" font-weight="800">Get SkyVoice on your device</text>
+<g font-size="32"><text x="120" y="640">🍎 macOS — Safari / Chrome</text><text x="120" y="705">🪟 Windows — Edge / Chrome</text><text x="120" y="770">📱 iPhone / iPad — Add to Home Screen</text><text x="120" y="835">🤖 Android — Install app</text><text x="120" y="900">🐧 Linux — Chrome / Chromium</text></g>
+<text x="120" y="1020" font-size="52" font-weight="800">Settings</text>
+<text x="120" y="1085" font-size="30" fill="#bfdbfe">Language, wake phrase, voice and look</text>
+<g font-size="28"><rect x="120" y="1120" width="260" height="58" rx="29" fill="#22d3ee"/><text x="160" y="1158" fill="#082f49">Auto detect</text>
+<rect x="410" y="1120" width="220" height="58" rx="29" fill="#123a9e"/><text x="465" y="1158">Hinglish</text>
+<rect x="660" y="1120" width="200" height="58" rx="29" fill="#123a9e"/><text x="720" y="1158">Hindi</text>
+<rect x="120" y="1205" width="200" height="58" rx="29" fill="#123a9e"/><text x="185" y="1243">Urdu</text>
+<rect x="350" y="1205" width="240" height="58" rx="29" fill="#123a9e"/><text x="410" y="1243">Bengali</text>
+<rect x="620" y="1205" width="220" height="58" rx="29" fill="#123a9e"/><text x="685" y="1243">Arabic</text></g>
+<text x="120" y="1360" font-size="32">🎙 Wake phrase — bas bolo, SkyVoice sunega</text>
+</g></g>
+<rect x="300" y="610" width="600" height="76" rx="38" fill="#07163f" stroke="#22d3ee" stroke-width="3"/>
+<text x="600" y="659" font-family="Arial" font-size="32" fill="#fff" text-anchor="middle">🎙 SkyVoice live chal raha hai</text>
+</svg>

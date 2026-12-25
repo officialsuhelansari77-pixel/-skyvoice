@@ -14,6 +14,8 @@ SkyVoice is a free AI voice agent. Just speak — it opens apps and sites, searc
 
 > “Can you pull up the reviews?” — SkyVoice listens, understands, and acts on the page in front of you.
 
+![SkyVoice app tour](assets/app-tour.svg)
+
 ## ▶ Live demo — see it being used
 
 Watch the animated demo above: say **“WhatsApp kholo”** and SkyVoice opens it. Say **“Show me my next meeting”** and it pulls it up.
