@@ -225,3 +225,45 @@ Yes — 95 language options: Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil,
 Thank you to everyone using SkyVoice or helping to build it. Star ⭐ the project, download it for free, and share it with friends.
 
 **Built by SUHEL ANSARI** — web developer.
+## 📲 Download and install SkyVoice
+
+### ⬇️ How to download
+1. Click the green **Code** button at the top of this page.
+2. Click **Download ZIP**.
+3. Unzip the file on your device. SkyVoice is yours, completely free. 🎉
+
+### 📱 Install on iPhone / iPad
+1. Open SkyVoice in **Safari**.
+2. Tap **Share** ⬆️.
+3. Tap **Add to Home Screen** ➕.
+4. Tap **Add**. SkyVoice now opens like an app. ✅
+
+### 🤖 Install on Android
+1. Open SkyVoice in **Chrome**.
+2. Tap **⋮** in the top corner.
+3. Tap **Install app** 📲.
+4. Tap **Install**. Done. ✅
+
+### 🍎 Install on Mac
+1. Open SkyVoice in **Safari** or **Chrome**.
+2. Allow **Microphone** 🎙️ when asked.
+3. Add it to your Dock for one-click access. ✅
+
+### 🪟 Install on Windows
+1. Open SkyVoice in **Chrome** or **Edge**.
+2. Allow **Microphone** 🎙️ when asked.
+3. Click **Install** in the address bar, if shown. ✅
+
+### 🔐 Access and permissions
+- 🎙️ **Microphone** — so SkyVoice can hear your voice commands.
+- 📷 **Camera** — only when you use camera features.
+- 📍 **Location** — only when you ask for nearby places or directions.
+- 🔔 **Notifications** — for reminders and routines.
+- ✅ You stay in control: SkyVoice asks before moving, sending, buying or deleting anything.
+- 🛑 Say **“Stop”** at any time to stop it instantly.
+
+### 🏷️ Tags
+`ai-voice-agent` `voice-assistant` `skyvoice` `free-ai` `hinglish` `hindi` `multilingual` `mac` `iphone` `android` `windows` `web-app` `productivity` `automation` `reminders` `open-source`
+
+⭐ Star this project if you like SkyVoice. Built by **SUHEL ANSARI**. ❤️
+
