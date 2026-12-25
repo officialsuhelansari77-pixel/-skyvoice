@@ -1,19 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
-<rect width="1200" height="640" rx="28" fill="#07163f"/>
-<rect x="70" y="60" width="1060" height="520" rx="22" fill="#ffffff"/>
-<rect x="70" y="60" width="1060" height="60" rx="22" fill="#e5e7eb"/>
-<circle cx="110" cy="90" r="11" fill="#ef4444"/><circle cx="142" cy="90" r="11" fill="#f59e0b"/><circle cx="174" cy="90" r="11" fill="#22c55e"/>
-<text x="230" y="99" font-family="Arial" font-size="26" fill="#374151">SkyVoice — live demo</text>
-<g font-family="Arial" font-size="30" fill="#111827">
-<text x="130" y="190" font-weight="700" font-size="44">📱 WhatsApp</text>
-<text x="130" y="255">▶️ YouTube</text>
-<text x="130" y="320">📷 Instagram</text>
-<text x="130" y="385">✉️ Gmail</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" rx="30" fill="#07163f"/>
+<rect x="60" y="50" width="1080" height="600" rx="24" fill="#f8fafc"/>
+<rect x="60" y="50" width="1080" height="62" rx="24" fill="#e5e7eb"/>
+<circle cx="102" cy="81" r="11" fill="#ef4444"/><circle cx="134" cy="81" r="11" fill="#f59e0b"/><circle cx="166" cy="81" r="11" fill="#22c55e"/>
+<text x="220" y="90" font-family="Arial" font-size="26" fill="#374151">SkyVoice — live, use hota hua</text>
+<!-- scene 1 WhatsApp -->
+<g opacity="0"><rect x="110" y="150" width="980" height="360" rx="20" fill="#dcfce7"/><text x="160" y="240" font-family="Arial" font-size="64" font-weight="800" fill="#14532d">💬 WhatsApp</text><text x="160" y="320" font-family="Arial" font-size="34" fill="#166534">Chat khul gaya ✅</text><text x="160" y="390" font-family="Arial" font-size="30" fill="#374151">“Bhai, kal milte hain” — message ready</text>
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.3;.38;1" dur="12s" repeatCount="indefinite"/></g>
+<!-- scene 2 meeting -->
+<g opacity="0"><rect x="110" y="150" width="980" height="360" rx="20" fill="#dbeafe"/><text x="160" y="240" font-family="Arial" font-size="64" font-weight="800" fill="#1e3a8a">📅 Next meeting</text><text x="160" y="320" font-family="Arial" font-size="34" fill="#1d4ed8">Team call — 5:00 PM</text><text x="160" y="390" font-family="Arial" font-size="30" fill="#374151">Join link ready ✅</text>
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.38;.46;.63;.71;1" dur="12s" repeatCount="indefinite"/></g>
+<!-- scene 3 reviews -->
+<g opacity="0"><rect x="110" y="150" width="980" height="360" rx="20" fill="#fef3c7"/><text x="160" y="240" font-family="Arial" font-size="64" font-weight="800" fill="#92400e">⭐ Reviews</text><text x="160" y="320" font-family="Arial" font-size="34" fill="#b45309">★★★★★ 4.8 — sabse accha</text><text x="160" y="390" font-family="Arial" font-size="30" fill="#374151">Reviews khul gaye ✅</text>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.71;.79;.96;1" dur="12s" repeatCount="indefinite"/></g>
+<!-- voice pill commands -->
+<g><rect x="260" y="545" width="680" height="82" rx="41" fill="#07163f"/>
+<g opacity="0"><text x="600" y="598" font-family="Arial" font-size="34" fill="#fff" text-anchor="middle">🎙 WhatsApp kholo</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.3;.36;1" dur="12s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="600" y="598" font-family="Arial" font-size="34" fill="#fff" text-anchor="middle">🎙 Show me my next meeting</text><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.4;.48;.63;.69;1" dur="12s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="600" y="598" font-family="Arial" font-size="34" fill="#fff" text-anchor="middle">🎙 Can you pull up the reviews?</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.73;.81;.96;1" dur="12s" repeatCount="indefinite"/></g>
 </g>
-<g opacity="0"><rect x="300" y="455" width="600" height="80" rx="40" fill="#07163f"/><text x="600" y="507" font-family="Arial" font-size="32" fill="#fff" text-anchor="middle">🎙 WhatsApp kholo</text>
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.45;.55" dur="9s" repeatCount="indefinite"/></g>
-<g opacity="0"><rect x="300" y="455" width="600" height="80" rx="40" fill="#07163f"/><text x="600" y="507" font-family="Arial" font-size="32" fill="#fff" text-anchor="middle">🎙 Show me my next meeting</text>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.55;.65;.9;1" dur="9s" repeatCount="indefinite"/></g>
-<circle cx="1050" cy="180" r="16" fill="#22c55e"><animate attributeName="r" values="12;22;12" dur="1.2s" repeatCount="indefinite"/></circle>
-<text x="600" y="625" font-family="Arial" font-size="24" fill="#bfdbfe" text-anchor="middle">Listening… speaking… acting — live</text>
+<circle cx="1045" cy="180" r="16" fill="#22c55e"><animate attributeName="r" values="11;24;11" dur="1s" repeatCount="indefinite"/></circle>
 </svg>
