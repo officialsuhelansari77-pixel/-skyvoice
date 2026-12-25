@@ -1,0 +1,8 @@
+{
+  "description": "A voice assistant app to control your computer and phone by voice, with a floating voice bar.",
+  "entry": "client/dist/index.html",
+  "name": "SkyVoice",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "skyvoice"
+}
