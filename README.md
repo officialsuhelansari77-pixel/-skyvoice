@@ -116,6 +116,31 @@ Star ⭐ this project if you like SkyVoice. Download it free and share it with f
 
 Your reminders, notes, history and settings stay with you. No password or API key is needed.
 
+
+## 🛍 Shopping by voice
+
+> “Can you pull up the reviews?” — SkyVoice listens, understands, and acts on the page in front of you.
+
+![SkyVoice screens](assets/screens.svg)
+
+| Type or say what you want | Read the answer and ask more |
+|---|---|
+| Your computer, by voice | You are in control |
+| Set up by voice | Stay in control of what it can do |
+
+## 🏗 Build from source
+
+```bash
+git clone https://github.com/officialsuhelansari77-pixel/-skyvoice.git
+cd -skyvoice
+```
+
+Then open the web app, allow microphone, and start speaking.
+
+## 📄 License
+
+Free under the MIT license. Built by SUHEL ANSARI.
+
 ## Built by SUHEL ANSARI
 
 Made with ❤️ by SUHEL ANSARI, web developer.
