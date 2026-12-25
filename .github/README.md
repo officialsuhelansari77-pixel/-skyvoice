@@ -22,7 +22,7 @@ Watch the animated demo above: say **“WhatsApp kholo”** and SkyVoice opens i
 
 ## Download
 
-Click **Code → Download ZIP** above to download SkyVoice free.
+Click **Code → Download ZIP** above to download SkyVoice for free.
 
 | Device | Download | First launch |
 |---|---|---|
@@ -55,7 +55,7 @@ Click **Code → Download ZIP** above to download SkyVoice free.
 
 **Which languages work?** 95 options including Hinglish, Hindi, Urdu and all major world languages.
 
-**Can it control my whole computer?** A web app cannot unrestricted-control another device — Apple, Google and Microsoft security prevents that. SkyVoice manages tasks, plans and reminders, opens apps on the current device, and guides native Siri / Google Assistant / Mac Voice Control setup.
+**Can it control my whole computer?** A web app cannot take unrestricted control of another device — Apple, Google and Microsoft security prevents that. SkyVoice manages tasks, plans and reminders, opens apps on the current device, and guides native Siri / Google Assistant / Mac Voice Control setup.
 
 
 ## ✨ Every feature
@@ -63,7 +63,7 @@ Click **Code → Download ZIP** above to download SkyVoice free.
 ### 🎙 Voice
 - Floating voice pill on every screen — tap to talk
 - Live transcript and waveform while you speak
-- Wake phrase mode — bas bolo, SkyVoice sunega
+- Wake-phrase mode — just speak, and SkyVoice listens
 - Spoken replies in your language, adjustable speed and voice
 - Keyboard shortcut and type-to-command fallback
 
@@ -82,7 +82,7 @@ Click **Code → Download ZIP** above to download SkyVoice free.
 - Mic listening and spoken reply both in your chosen language
 
 ### 📱 Apps by voice
-- “WhatsApp kholo”, “YouTube open karo”, “Instagram chalao”
+- “WhatsApp kholo”, “Open YouTube”, “Open Instagram”
 - Gmail, Maps, Spotify, Telegram, Amazon, Netflix, GitHub, LinkedIn, ChatGPT and more
 - Real-looking app icons, one-tap launcher grid
 - Call and message by voice
@@ -112,7 +112,7 @@ Click **Code → Download ZIP** above to download SkyVoice free.
 
 ## 🤝 Community
 
-Star ⭐ this project if you like SkyVoice. Download it free and share it with friends.
+Star ⭐ this project if you like SkyVoice. Download it for free and share it with friends.
 
 ## 🔒 Security and privacy
 
@@ -145,7 +145,7 @@ Free under the MIT license. Built by SUHEL ANSARI.
 
 ## Built by SUHEL ANSARI
 
-Made with ❤️ by SUHEL ANSARI, web developer.
+Made with ❤️ by SUHEL ANSARI, Web Developer.
 ---
 
 # About SkyVoice — everything
@@ -195,14 +195,14 @@ Yes — 95 language options: Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil,
 | Say this | SkyVoice does |
 |---|---|
 | WhatsApp kholo | Opens WhatsApp |
-| YouTube open karo | Opens YouTube |
+| Open YouTube | Opens YouTube |
 | Show me my next meeting | Shows your meeting |
 | Can you pull up the reviews? | Opens reviews |
 | Remind me to go to the gym | Saves a reminder |
-| Note likho | Saves a note |
-| Timer lagao 5 minute | Starts a timer |
-| Call karo | Opens the dialler |
-| Search karo | Searches the web |
+| Write a note | Saves a note |
+| Set a timer for 5 minutes | Starts a timer |
+| Make a call | Opens the dialler |
+| Search the web | Searches the web |
 
 ## ❓ Before you download
 
@@ -222,6 +222,6 @@ Yes — 95 language options: Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil,
 
 ## 🤝 Thank you
 
-Thank you to everyone using SkyVoice or helping to build it. Star ⭐ the project, download it free, and share it with friends.
+Thank you to everyone using SkyVoice or helping to build it. Star ⭐ the project, download it for free, and share it with friends.
 
 **Built by SUHEL ANSARI** — web developer.
