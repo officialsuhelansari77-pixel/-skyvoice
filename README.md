@@ -55,6 +55,67 @@ Click **Code → Download ZIP** above to download SkyVoice free.
 
 **Can it control my whole computer?** A web app cannot unrestricted-control another device — Apple, Google and Microsoft security prevents that. SkyVoice manages tasks, plans and reminders, opens apps on the current device, and guides native Siri / Google Assistant / Mac Voice Control setup.
 
+
+## ✨ Every feature
+
+### 🎙 Voice
+- Floating voice pill on every screen — tap to talk
+- Live transcript and waveform while you speak
+- Wake phrase mode — bas bolo, SkyVoice sunega
+- Spoken replies in your language, adjustable speed and voice
+- Keyboard shortcut and type-to-command fallback
+
+### 🤖 AI Agent Manager
+- Mac, iPhone, Android and Web device cards with live status
+- Add and remove your devices
+- Multi-step agent plans from one goal, step by step
+- Daily routines that run on time
+- Activity log of everything the agent did
+- Agent chat in Hinglish and English
+
+### 🌍 Languages
+- 95 language options with search
+- Auto detect, Hinglish, Hindi, Urdu, Bengali, Tamil, Telugu, Marathi, Gujarati, Punjabi, Kannada, Malayalam
+- Arabic, Spanish, French, German, Portuguese, Russian, Chinese, Japanese, Korean and many more
+- Mic listening and spoken reply both in your chosen language
+
+### 📱 Apps by voice
+- “WhatsApp kholo”, “YouTube open karo”, “Instagram chalao”
+- Gmail, Maps, Spotify, Telegram, Amazon, Netflix, GitHub, LinkedIn, ChatGPT and more
+- Real-looking app icons, one-tap launcher grid
+- Call and message by voice
+
+### 🔐 Permissions
+- Microphone, camera, location and notification Allow buttons
+- Live permission status
+- Step-by-step setup for iPhone, Android, Mac, Windows and Web
+
+### ⏰ Everyday help
+- Reminders, notes and tasks by voice
+- Timers, plans and daily routines
+- Questions answered in your language
+- Command history saved
+
+### 🎨 Design
+- Dark navy mountain hero, big SkyVoice logo
+- “Your computer, by voice”
+- Live animated demo showing it being used
+- Accent colours, professional English interface
+
+## 🗺 Roadmap
+
+- More native device setup guides
+- More voice commands and routines
+- Community feedback and improvements
+
+## 🤝 Community
+
+Star ⭐ this project if you like SkyVoice. Download it free and share it with friends.
+
+## 🔒 Security and privacy
+
+Your reminders, notes, history and settings stay with you. No password or API key is needed.
+
 ## Built by SUHEL ANSARI
 
 Made with ❤️ by SUHEL ANSARI, web developer.
